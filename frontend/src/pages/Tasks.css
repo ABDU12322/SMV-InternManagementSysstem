@@ -1,0 +1,28 @@
+.tasks-container {
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.table-responsive {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  background-color: #667eea;
+  color: white;
+  border: none;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9ff;
+}
+
+.badge {
+  padding: 0.5em 0.8em;
+  font-size: 0.85em;
+}

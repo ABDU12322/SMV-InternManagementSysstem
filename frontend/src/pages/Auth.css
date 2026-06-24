@@ -1,0 +1,34 @@
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #035e3f 0%, #7c54a3 100%);
+}
+
+.auth-content {
+  max-width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.auth-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  width: 40%;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.auth-card h1 {
+  color: #667eea;
+  font-weight: bold;
+}
+
+.auth-card h3 {
+  color: #333;
+  margin-bottom: 30px;
+}
